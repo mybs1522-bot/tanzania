@@ -78,7 +78,7 @@ function SelarButton({ email }: { email: string }) {
       onClick={handleSelar}
       className="w-full py-3.5 bg-green-600 hover:bg-green-700 rounded-xl flex items-center justify-center gap-2.5 transition-all"
     >
-      <img src="https://flagcdn.com/w40/ke.png" alt="Kenya flag" className="w-5 h-5" />
+      <img src="https://flagcdn.com/w40/tz.png" alt="Tanzania flag" className="w-5 h-5" />
       <span className="text-white font-bold text-base">Pay with M-Pesa / Shilling</span>
     </button>
   );
